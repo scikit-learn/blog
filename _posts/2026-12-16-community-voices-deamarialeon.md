@@ -41,7 +41,7 @@ Community Voices is our interview series where we introduce you to members of th
 
 ## Interview with Dea María Léon
 
-This month, I’m delighted to speak with Dea María Léon ([@DeaMariaLeon](https://github.com/DeaMariaLeon)), a scikit-learn core contributor who has been contributing to the scientific Python ecosystem since 2022. It’s lovely to catch up with Dea and learn more about what she's beeen working on.
+This month, I'm delighted to speak with Dea María Léon ([@DeaMariaLeon](https://github.com/DeaMariaLeon)), a scikit-learn core contributor who has been contributing to the scientific Python ecosystem since 2022. It's lovely to catch up with Dea and learn more about what she's been working on.
 
 **Cailean:** Hi Dea! Tell us a bit about yourself and how you first got involved in scikit-learn.
 
